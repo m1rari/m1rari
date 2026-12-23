@@ -11,6 +11,9 @@ I build APIs in C# and web interfaces in React. I’m especially interested in w
 **[Clean Architecture with Metrics](https://github.com/m1rari/CleanArchitectureWithMetrics)**  
 A .NET API template with separate domain, application and infrastructure layers. Docker Compose brings up PostgreSQL alongside Prometheus, Grafana and Loki so I can explore metrics and logs locally.
 
+**[Food & Finance Tracker](https://github.com/m1rari/FoodAndFinanceTrack)**  
+A Telegram Mini App for tracking meals and expenses. A React and TypeScript interface connects to an ASP.NET Core API backed by PostgreSQL.
+
 **[Vocal Trainer](https://github.com/m1rari/vocal-trainer)**  
 A browser app for practising notes, warm-ups and karaoke. Sing into the microphone and the pitch gauge shows how close you are to the target note.
 
